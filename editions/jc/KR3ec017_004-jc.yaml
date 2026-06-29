@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR3ec017/jc/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大豆黃卷味甘平無毒主濕痹筋攣膝痛五臟胃氣結積益氣止毒食療云破婦人惡血良
+  hash: sha256:09b1c49c37992056e5d9a8443d0df479bd3201b353ffa209730be151a7683389
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ec017_jc_NaN-d23.d5.h1s1}
+  - {type: 'tls:div-end', offset: 35, content: '', id: KR3ec017_jc_000-d23d5}
+  - {type: 'tls:div-start', offset: 35, content: '', id: KR3ec017_jc_000-d23d6, level: 2, head_text: 酒}
+metadata:
+  title: 增廣和劑局方藥性總論
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec017.xml
+hash: sha256:de25f2cf23d0756ea433beb4ee9000aa05018c42553bf96d9de526b20e2d70f9

@@ -1,0 +1,31 @@
+canonical_identifier: bkk:krp/KR3ec017/bkk/v1/markers/4
+seq: 4
+markers:
+  front: []
+  body:
+  - {type: xml-element, offset: 4, content: '', id: KR3ec017_jc_NaN-d23.d5p2, name: p, role: open, attrs: {'xml:id': KR3ec017_jc_NaN-d23.d5p2}}
+  - {type: 'tls:seg', offset: 4, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s1}
+  - {type: punctuation, offset: 6, content: ，, id: KR3ec017_jc_004-bkkpn1}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s2}
+  - {type: punctuation, offset: 7, content: ，, id: KR3ec017_jc_004-bkkpn2}
+  - {type: 'tls:seg', offset: 7, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s3}
+  - {type: punctuation, offset: 9, content: 。, id: KR3ec017_jc_004-bkkpn3}
+  - {type: 'tls:seg', offset: 9, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s4}
+  - {type: punctuation, offset: 16, content: ，, id: KR3ec017_jc_004-bkkpn4}
+  - {type: 'tls:seg', offset: 16, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s5}
+  - {type: punctuation, offset: 22, content: ，, id: KR3ec017_jc_004-bkkpn5}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s6}
+  - {type: punctuation, offset: 24, content: ，, id: KR3ec017_jc_004-bkkpn6}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s7}
+  - {type: punctuation, offset: 26, content: 。, id: KR3ec017_jc_004-bkkpn7}
+  - {type: 'tls:seg', offset: 26, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s8}
+  - {type: punctuation, offset: 26, content: 《, id: KR3ec017_jc_004-bkkpn8}
+  - {type: punctuation, offset: 28, content: 》, id: KR3ec017_jc_004-bkkpn9}
+  - {type: punctuation, offset: 29, content: ：, id: KR3ec017_jc_004-bkkpn10}
+  - {type: 'tls:seg', offset: 29, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s9}
+  - {type: punctuation, offset: 34, content: ，, id: KR3ec017_jc_004-bkkpn11}
+  - {type: 'tls:seg', offset: 34, content: '', id: KR3ec017_jc_NaN-d23.d5.p2s10}
+  - {type: punctuation, offset: 35, content: 。, id: KR3ec017_jc_004-bkkpn12}
+  - {type: xml-element, offset: 35, content: '', id: KR3ec017_jc_NaN-d23.d5p2_end, name: p, role: close, attrs: {'xml:id': KR3ec017_jc_NaN-d23.d5p2}}
+  back: []
+hash: sha256:942bdfead52f2923e7ba7b3540c83e34b50414ae3fe7ff148e2acfd1d9253b1f
