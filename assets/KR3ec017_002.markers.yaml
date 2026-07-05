@@ -23,7 +23,6 @@ markers:
   - {type: 'tls:seg', offset: 25, content: '', id: KR3ec017_jc_NaN-d5.d33.p2s9}
   - {type: punctuation, offset: 27, content: ，, id: KR3ec017_jc_002-bkkpn9}
   - {type: 'tls:seg', offset: 27, content: '', id: KR3ec017_jc_NaN-d5.d33.p2s10}
-  - {type: substitution, offset: 27, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 29, content: 。, id: KR3ec017_jc_002-bkkpn10}
   - {type: 'tls:seg', offset: 29, content: '', id: KR3ec017_jc_NaN-d5.d33.p2s11}
   - {type: punctuation, offset: 32, content: ，, id: KR3ec017_jc_002-bkkpn11}
@@ -46,7 +45,6 @@ markers:
   - {type: 'tls:seg', offset: 53, content: '', id: KR3ec017_jc_NaN-d5.d33.p2s19}
   - {type: punctuation, offset: 59, content: ，, id: KR3ec017_jc_002-bkkpn21}
   - {type: 'tls:seg', offset: 59, content: '', id: KR3ec017_jc_NaN-d5.d33.p2s20}
-  - {type: substitution, offset: 59, original: 屍, replacement: 尸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0018}}
   - {type: punctuation, offset: 63, content: ，, id: KR3ec017_jc_002-bkkpn22}
   - {type: 'tls:seg', offset: 63, content: '', id: KR3ec017_jc_NaN-d5.d33.p2s21}
   - {type: punctuation, offset: 65, content: ，, id: KR3ec017_jc_002-bkkpn23}
@@ -70,4 +68,4 @@ markers:
   - {type: punctuation, offset: 96, content: 。, id: KR3ec017_jc_002-bkkpn32}
   - {type: xml-element, offset: 96, content: '', id: KR3ec017_jc_NaN-d5.d33p2_end, name: p, role: close, attrs: {'xml:id': KR3ec017_jc_NaN-d5.d33p2}}
   back: []
-hash: sha256:346d9f59f82bf5524b84682fa5973170a874bc2778474cf5b0b7ba981a01c837
+hash: sha256:8e4f6e4bc6c38f39d45ada2262834ebb2655554a4e434c3cb01498d6d6dd1efc
